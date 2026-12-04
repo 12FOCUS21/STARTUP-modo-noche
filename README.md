@@ -2,7 +2,10 @@
 
 **[Ver la página en GitHub Pages](https://12focus21.github.io/STARTUP-modo-noche/)**
 
-Modo Noche es un proyecto de Programación Aplicada II. Presenta una startup ficticia de accesorios para el descanso, como lentes rojos, antifaces y lámparas de luz tenue. El sitio tiene tres páginas: **Inicio**, **Catálogo** y **Contacto**.
+- **Estudiante:** Carrasco Burga Jesús David
+- **Asignatura:** Programación Aplicada II
+
+Modo Noche presenta una startup ficticia de accesorios para el descanso, como lentes rojos, antifaces y lámparas de luz tenue. El sitio tiene tres páginas: **Inicio**, **Catálogo** y **Contacto**.
 
 La estructura está hecha con HTML5 y el diseño con Bootstrap 5.3.9 local, sin CSS propio. El formulario usa JavaScript para mostrar una simulación del correo en una ventana modal. No envía correos, no guarda datos y no realiza ventas.
 
@@ -24,7 +27,7 @@ Para probar el proyecto sin conexión, descarga el repositorio y abre `index.htm
 | `modal` y `contacto.js` | Muestran la vista previa del correo al validar el formulario. No se guardan datos ni se envían correos. |
 | `footer` | Cierra las tres páginas y mantiene centrada la identificación del proyecto. |
 
-Las imágenes y los precios son referenciales. Para preparar el informe de Word, captura la página de Inicio completa y usa esta tabla como guía para explicar cada bloque con un fragmento del código.
+Las imágenes y los precios son referenciales.
 
 ## Fuentes de las imágenes
 
