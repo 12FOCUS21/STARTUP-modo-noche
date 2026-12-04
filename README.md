@@ -7,27 +7,13 @@
 
 Modo Noche presenta una startup ficticia de accesorios para el descanso, como lentes rojos, antifaces y lámparas de luz tenue. El sitio tiene tres páginas: **Inicio**, **Catálogo** y **Contacto**.
 
-La estructura está hecha con HTML5 y el diseño con Bootstrap 5.3.9 local, sin CSS propio. El formulario usa JavaScript para mostrar una simulación del correo en una ventana modal. No envía correos, no guarda datos y no realiza ventas.
+## Estructura del sitio
 
-Para probar el proyecto sin conexión, descarga el repositorio y abre `index.html` en el navegador, sin moverlo de su carpeta.
+Las tres páginas usan HTML5: `header` y `nav` para el menú, `main` y `section` para el contenido, y `footer` para el pie de página. El diseño usa Bootstrap 5.3.9 local, sin CSS propio.
 
-## Guía para la exposición
-
-| Bloque | Cómo se usa y para qué sirve |
-| --- | --- |
-| `head` | Declara UTF-8, configura el ancho de pantalla con `viewport` y carga la hoja local de Bootstrap. No hay CSS propio. |
-| `header`, `nav`, `navbar` y `collapse` | Agrupan el menú común. Bootstrap lo pliega en móvil; los enlaces son relativos y `aria-current` indica la página actual. |
-| `main`, `section` y encabezados | Separan el contenido principal de la navegación. Cada página tiene un título principal y subdivisiones con `h2` y `h3`. |
-| `container`, `row`, `col-md-6` y `col-lg-4` | Alinean el contenido y distribuyen las tarjetas en una, dos o tres columnas según el ancho. `g-4` deja separación. |
-| `article`, `card`, `badge` y `img` | Cada producto tiene foto, texto alternativo, categoría, precio y enlace. `ratio-4x3` iguala el marco; `object-fit-cover` o `object-fit-contain` ajusta la foto. |
-| `alert` y `strong` | Destacan el producto de lanzamiento y el aviso de que el registro es una simulación. |
-| `accordion` | Agrupa las preguntas frecuentes. Se abre con los atributos `data-bs-*`, sin código JavaScript propio. |
-| `table-responsive`, `thead`, `tbody` y `th` | Presentan accesorios por categoría. `scope` identifica encabezados de columna o fila. |
-| `form`, `label`, `input`, `select` y `textarea` | Recogen los datos de ejemplo. `for` vincula las etiquetas y `required` activa la validación del navegador. |
-| `modal` y `contacto.js` | Muestran la vista previa del correo al validar el formulario. No se guardan datos ni se envían correos. |
-| `footer` | Cierra las tres páginas y mantiene centrada la identificación del proyecto. |
-
-Las imágenes y los precios son referenciales.
+- **Inicio (`index.html`):** presentación de la marca y preguntas frecuentes en un acordeón.
+- **Catálogo (`catalogo.html`):** tarjetas en una cuadrícula adaptable y una tabla de accesorios. Las imágenes y los precios son referenciales.
+- **Contacto (`contacto.html`):** formulario con validación de HTML5. Un script breve muestra la vista previa del correo en una ventana modal, sin enviarlo ni guardar datos.
 
 ## Fuentes de las imágenes
 
