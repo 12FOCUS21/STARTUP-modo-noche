@@ -1,15 +1,17 @@
 # Modo Noche
 
-**[Ver la página en GitHub Pages](https://12focus21.github.io/STARTUP-modo-noche/)**
+**[Ver el sitio en GitHub Pages](https://12focus21.github.io/modo-noche/)** · [Ver el código](https://github.com/12FOCUS21/modo-noche)
 
 - **Estudiante:** Carrasco Burga Jesús David
 - **Asignatura:** Programación Aplicada II
 
 Modo Noche presenta una startup ficticia de accesorios para el descanso, como lentes rojos, antifaces y lámparas de luz tenue. El sitio tiene tres páginas: **Inicio**, **Catálogo** y **Contacto**.
 
+Esta es la **versión independiente de referencia** para mostrar el proyecto. También se conserva una [copia de la actividad en el repositorio de Programación Aplicada II](https://github.com/12FOCUS21/programacion-aplicada-ii/tree/main/unidad-01/semana-04/actividad) como evidencia del curso; no es un proyecto diferente.
+
 ## Estructura del sitio
 
-Las tres páginas usan HTML5: `header` y `nav` para el menú, `main` y `section` para el contenido, y `footer` para el pie de página. El diseño usa Bootstrap 5.3.9 local, sin CSS propio.
+Las tres páginas usan HTML5: `header` y `nav` para el menú, `main` y `section` para el contenido, y `footer` para el pie de página. El diseño usa Bootstrap 5.3.9 local, sin CSS propio. Las licencias de Bootstrap y Popper están en [`bootstrap/`](bootstrap/).
 
 - **Inicio (`index.html`):** presentación de la marca y preguntas frecuentes en un acordeón.
 - **Catálogo (`catalogo.html`):** tarjetas en una cuadrícula adaptable y una tabla de accesorios. Las imágenes y los precios son referenciales.
